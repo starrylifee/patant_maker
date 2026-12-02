@@ -146,6 +146,11 @@
   #savedNote { position: fixed; right: 18px; bottom: 14px; font-size: 13px; color: #888; opacity: 0; transition: opacity .3s; }
   #shrinkNote { position: fixed; left: 50%; transform: translateX(-50%); bottom: 20px; max-width: 520px; background: #fff4f2; border: 2px solid var(--danger, #c0392b); color: #a33025; font-size: 14.5px; font-weight: bold; padding: 12px 18px; border-radius: 12px; box-shadow: 0 6px 20px rgba(0,0,0,.15); opacity: 0; pointer-events: none; transition: opacity .3s; z-index: 50; }
 </style>
+<style>
+.apptteul-policies { display: flex; width: 100%; box-sizing: border-box; flex-wrap: wrap; align-items: baseline; justify-content: center; gap: 3px 12px; padding: 9px 2px; margin-top: 8px; font: inherit; font-size: 13px; line-height: 1.55; color: inherit; }
+.apptteul-policies a { color: inherit; font: inherit; text-decoration: underline; text-underline-offset: 3px; }
+.apptteul-policies a:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+</style>
 </head>
 <body>
 
@@ -163,7 +168,13 @@
     <button id="btnEnter">시작하기 🚀</button>
     <div id="enterMsg"></div>
     <a href="/teacher.html" style="display:block; margin-top:14px; font-size:12.5px; color:#aab3c5; text-decoration:none; text-align:right">🧑‍🏫 교사용</a>
+  
+<div class="apptteul-policies" data-apptteul-footer="patent-maker" role="navigation" aria-label="앱 운영 및 정책">
+    <span><a href="https://apptteul.vercel.app/" target="_blank" rel="noopener noreferrer">앱뜰</a>의 교육용 앱</span>
+    <a href="https://apptteul.vercel.app/policies/patent-maker/privacy" target="_blank" rel="noopener noreferrer">개인정보 처리방침</a>
+    <a href="https://apptteul.vercel.app/policies/patent-maker/terms" target="_blank" rel="noopener noreferrer">이용약관</a>
   </div>
+</div>
 </section>
 
 <!-- 메인 -->
